@@ -26,6 +26,8 @@ const ALLOWED_ORIGINS = [
   "https://ytify.pp.ua",
   "https://ytify.netlify.app",
   "https://ytify-zeta.vercel.app",
+  "https://ytify.pages.dev",
+  "https://ytifya.pages.dev",
   "http://localhost:3000",
   "http://localhost:5173",
 ];
